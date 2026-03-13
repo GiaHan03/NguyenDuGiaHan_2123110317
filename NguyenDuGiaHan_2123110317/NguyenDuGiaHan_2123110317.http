@@ -1,0 +1,6 @@
+@NguyenDuGiaHan_2123110317_HostAddress = http://localhost:5139
+
+GET {{NguyenDuGiaHan_2123110317_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
